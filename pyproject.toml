@@ -1,0 +1,11 @@
+[project]
+name = "research-codex-loop"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Windows ChatGPT App research collaboration skill for Codex"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ChatGPT 研究协作"
+  short_description: "直接使用 App 内 ChatGPT 指导设计，由 Codex 实现并自动回传实验结果"
+  default_prompt: "使用 $research-codex-loop，让 App 内的 ChatGPT 指导当前任务的设计，由你实现、验证并自动回传结果；对话名称可省略。"
